@@ -1,0 +1,28 @@
+name: counter_app
+description: "A new Flutter project."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.2.3 <4.0.0" # Versi SDK yang lebih umum digunakan
+
+# DEPENDENCIES UNTUK APLIKASI
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Paket ikon iOS
+  cupertino_icons: ^1.0.8
+
+  # Paket progress bar dipindahkan ke sini
+  simple_circular_progress_bar: ^1.0.2
+
+# DEPENDENCIES HANYA UNTUK DEVELOPMENT/TESTING
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^4.0.0 # Versi disesuaikan
+
+flutter:
+  uses-material-design: true

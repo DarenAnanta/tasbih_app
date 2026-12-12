@@ -1,16 +1,18 @@
-# counter_app
+# Tasbih App — StatefulWidget
 
-A new Flutter project.
+A digital tasbih (dhikr counter) built with `StatefulWidget` and `setState`. See [tasbih-getx](https://github.com/DarenAnanta/tasbih-getx) for the same app using GetX.
 
-## Getting Started
+Part of my Mobile Programming practicum exercises.
 
-This project is a starting point for a Flutter application.
+## What it covers
 
-A few resources to get you started if this is your first Flutter project:
+- Counter that stops at 33, with reset
+- Circular progress bar (`simple_circular_progress_bar`) driven by a `ValueNotifier`
+- Widget lifecycle: `initState` and `dispose`
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Run
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+flutter pub get
+flutter run
+```

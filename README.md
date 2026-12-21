@@ -1,6 +1,6 @@
 # Tasbih App — StatefulWidget
 
-A digital tasbih (dhikr counter) built with `StatefulWidget` and `setState`. See [tasbih-getx](https://github.com/DarenAnanta/tasbih-getx) for the same app using GetX.
+A digital tasbih (dhikr counter) built with `StatefulWidget` and `setState`. See [tasbih_getx](https://github.com/DarenAnanta/tasbih_getx) for the same app using GetX.
 
 Part of my Mobile Programming practicum exercises.
 
